@@ -1,6 +1,6 @@
 const texts = {
 ko: {
- ui:["우리집 분리배출","무엇을 버리시나요?","봉투가 필요하신가요?","종량제봉투 · 음식물봉투","CU 주안수석점 · 주안동 804-32 1층","네이버 지도에서 보기","코멧 분리수거 봉투","권장 용량 30L · 50L","쿠팡에서 보기","CU 직원에게 이 문구를 보여주세요.","미추홀구 공식 안내","재활용품","음식물","닫기"],
+ ui:["우리집 분리배출","무엇을 버리시나요?","봉투가 필요하신가요?","종량제봉투 · 음식물봉투","CU 주안수석점 · 주안동 804-32 1층","네이버 지도에서 보기","코멧 분리수거 봉투","권장 용량 30L · 50L","쿠팡에서 보기","CU 직원에게 이 문구를 보여주세요.","미추홀구청 공식 배출 안내","재활용품","음식물","닫기"],
  items:[
   ["종이류","종이백, 상자, 신문","아무 상자에"],
   ["재활용품","페트병, 배달 용기, 캔","투명봉투","종이백 대신 투명봉투에 종류별로 나눠 담아 주세요."],
@@ -8,7 +8,7 @@ ko: {
   ["음식물쓰레기","남은 밥, 과일 껍질, 채소","음식물 전용봉투","음식물만 전용봉투에 담아 음식물 수거통에 넣어 주세요."]
  ]},
 zh: {
- ui:["本楼垃圾分类","您要扔什么？","需要垃圾袋吗？","普通垃圾袋和厨余垃圾袋","CU 주안수석점 · 주안동 804-32 1楼","在 Naver 地图查看","Comet 分类垃圾袋","建议容量 30L · 50L","在 Coupang 查看","请向 CU 店员出示下面的韩语。","弥邹忽区官方指南","可回收物","厨余垃圾","关闭"],
+ ui:["本楼垃圾分类","您要扔什么？","需要垃圾袋吗？","普通垃圾袋和厨余垃圾袋","CU 주안수석점 · 주안동 804-32 1楼","在 Naver 地图查看","Comet 分类垃圾袋","建议容量 30L · 50L","在 Coupang 查看","请向 CU 店员出示下面的韩语。","弥邹忽区政府官方垃圾分类指南","可回收物","厨余垃圾","关闭"],
  items:[
   ["纸类","纸袋、纸箱、报纸","任意纸箱"],
   ["可回收物","塑料瓶、外卖盒、罐头","透明袋","请按种类分装到透明袋里，不要用纸袋。"],
@@ -16,7 +16,7 @@ zh: {
   ["厨余垃圾","剩饭、果皮、蔬菜","厨余专用袋","请只将厨余装入专用袋，放入厨余桶。"]
  ]},
 ja: {
- ui:["ごみの分け方","何を捨てますか？","ごみ袋が必要ですか？","一般ごみ・生ごみ指定袋","CU 주안수석점 · 주안동 804-32 1階","Naver マップで見る","Comet 分別用ごみ袋","おすすめの容量 30L・50L","Coupang で見る","CU の店員にこの韓国語を見せてください。","ミチュホル区公式案内","資源ごみ","生ごみ","閉じる"],
+ ui:["ごみの分け方","何を捨てますか？","ごみ袋が必要ですか？","一般ごみ・生ごみ指定袋","CU 주안수석점 · 주안동 804-32 1階","Naver マップで見る","Comet 分別用ごみ袋","おすすめの容量 30L・50L","Coupang で見る","CU の店員にこの韓国語を見せてください。","ミチュホル区役所の公式ごみ出し案内","資源ごみ","生ごみ","閉じる"],
  items:[
   ["紙類","紙袋・段ボール・新聞","どの段ボール箱でもOK"],
   ["資源ごみ","ペットボトル・出前容器・缶","透明袋","紙袋は使わず、種類ごとに透明袋へ。"],
@@ -24,7 +24,7 @@ ja: {
   ["生ごみ","残りご飯・果物の皮・野菜","生ごみ指定袋","生ごみだけを指定袋に入れ、生ごみ回収容器へ。"]
  ]},
 en: {
- ui:["Waste sorting","What are you throwing away?","Need bags?","Official general & food waste bags","CU 주안수석점 · 804-32 Juan-dong, 1F","Open in Naver Map","Comet recycling bags","Suggested sizes 30L · 50L","View on Coupang","Show this Korean phrase to the CU cashier.","Michuhol-gu guidelines","Recycling","Food waste","Close"],
+ ui:["Waste sorting","What are you throwing away?","Need bags?","Official general & food waste bags","CU 주안수석점 · 804-32 Juan-dong, 1F","Open in Naver Map","Comet recycling bags","Suggested sizes 30L · 50L","View on Coupang","Show this Korean phrase to the CU cashier.","Official Michuhol-gu waste guide","Recycling","Food waste","Close"],
  items:[
   ["Paper","Paper bags, boxes, newspapers","Any cardboard box"],
   ["Recycling","PET bottles, takeout tubs, cans","Clear bags","Use a separate clear bag for each material. No paper bags."],
@@ -59,7 +59,12 @@ function render(code){
  main.innerHTML=`<h1>${t[1]}</h1>
  <div class="grid">${items.map(([name,examples,target],i)=>`<button class="card" style="--bg:${colors[i][0]};--ink:${colors[i][1]}">${picture(i)}${icon('M9 5l7 7-7 7')}<b>${name}</b><p>${examples}</p><span>${icon('M3 12h18m-7-7 7 7-7 7')}${target}</span></button>`).join('')}</div>
  <h2>${t[2]}</h2><div class="buy">${shop()}${bags}</div>
- <footer>${t[10]}<div>${[446,445,1595].map((sq,i)=>link('https://www.michuhol.go.kr/main/content.do?sq='+sq,i===2?['비닐류','塑料薄膜','袋類','Plastic film'][col]:t[i+11])).join(' ')}</div></footer>`
+ <footer aria-labelledby="official-title">
+  <div class="authority">
+   ${icon('M2 9L12 3L22 9H2ZM5 12v6m5-6v6m4-6v6m5-6v6M2 21h20')}
+   <div><h2 id="official-title">${t[10]}</h2><span>www.michuhol.go.kr</span></div>
+  </div>
+  <div class="official-links">${[446,445,1595].map((sq,i)=>link('https://www.michuhol.go.kr/main/content.do?sq='+sq,i===2?['비닐류','塑料薄膜','袋類','Plastic film'][col]:t[i+11])).join(' ')}</div></footer>`
  const cards=[...main.querySelectorAll('.card')]
  cards.forEach((card,i)=>card.onclick=()=>{
  const [name,,target,detail]=items[i]
