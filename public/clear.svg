@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" stroke-linejoin="round" stroke-linecap="round">
+ <defs><linearGradient id="film"><stop stop-color="#94c8de"/><stop offset=".22" stop-color="#fff"/><stop offset=".6" stop-color="#d7edf5"/><stop offset="1" stop-color="#80aec9"/></linearGradient></defs>
+ <ellipse cx="60" cy="105" rx="45" ry="8" fill="#90b6cd" opacity=".3"/>
+ <g stroke="#386987" stroke-width="2.5">
+ <path fill="#c0e4fa" d="M25 94 36 60 43 55 46 48 58 52 56 61 59 68 49 102Z"/>
+ <path fill="#4991d9" d="M44 49 47 42 61 47 58 54ZM31 73 54 81 50 92 28 84Z"/>
+ <path fill="#91cfa2" d="M76 99 57 61 61 51 58 41 70 36 74 47 84 51 99 88Z"/>
+ <path fill="#f59979" d="M46 102V71L50 67H70L75 71V102Z"/>
+ <path fill="#fff" d="M47 87Q56 91 75 77V86Q56 99 47 95Z"/>
+ <path fill="url(#film)" fill-opacity=".53" d="M53 28 39 12 53 7 61 17 69 6 81 14 66 28Q95 43 102 78L107 101Q98 111 62 106Q35 111 13 102L18 79Q19 50 53 28Z"/>
+ <path d="M49 29 69 26 70 32 50 35Z" fill="#fff"/>
+ </g>
+ <path d="M30 64Q34 53 50 40M26 74 23 87M84 54Q95 76 94 91M70 98 88 97" fill="none" stroke="#fff" stroke-width="5"/>
+</svg>
