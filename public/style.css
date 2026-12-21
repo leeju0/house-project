@@ -19,7 +19,7 @@ button{text-align:left;position:relative}
 b{font-size:21px}
 p{line-height:1.55;color:#51615d;font-size:15px;margin:6px 0 16px}
 .card span{margin-top:auto;font-weight:700;color:var(--ink);font-size:17px;display:flex;gap:6px;align-items:center}
-.buy{align-items:stretch;margin:18px 0 28px;gap:16px}
+.buy{align-items:flex-start;margin:18px 0 28px;gap:16px}
 .shop{flex:1;background:white;border-radius:20px;border:1px solid #dfe7e1;padding:22px}
 .shop b{font-size:18px}
 .shop strong{margin-bottom:10px}
@@ -73,7 +73,7 @@ h2{font-size:20px}
 b{font-size:17px}
 .card span{font-size:15px;gap:3px}
 p{font-size:14px;margin:4px 0 12px}
-.buy{flex-direction:column;gap:12px;margin-top:14px}
+.buy{align-items:stretch;flex-direction:column;gap:12px;margin-top:14px}
 .shop{padding:18px}
 }
 @media(max-width:540px){
@@ -131,3 +131,12 @@ dialog .photo img{position:absolute;width:133.333%;height:75%;left:-16.666%;top:
 @media(max-width:760px){.destination .container-image{width:clamp(52px,14vw,74px)}.destination span{font-size:14px}.destination{padding-top:10px}}
 @media(max-width:420px){.destination span{font-size:13px}.destination span svg{width:12px}.destination .container-image{width:46px}}
 @media(max-width:360px){.destination .container-image{width:41px}.destination span{font-size:12px}}
+.photo img{filter:url(#even-light) grayscale(1) contrast(1.1)}
+.photo img[src="food.jpg"]{filter:url(#even-light) saturate(1.08) contrast(1.04)}
+.stores{margin-bottom:15px}
+.stores summary{cursor:pointer;background:#e5f6ec;color:#006c4b;font-weight:700;padding:13px;border-radius:12px;text-align:center;font-size:15px}
+.stores a{justify-content:space-between;background:transparent;padding:13px 3px;border-radius:0;border-bottom:1px solid #e3ebe6;font-size:14px;gap:6px}
+.stores a:hover{background:#f4faf6}
+.stores a span+span{font-size:13px;font-weight:400;color:#52645d;text-align:right;margin-left:auto}
+.stores p{font-size:13px;margin:10px 0}
+@media(max-width:380px){.stores a{display:grid;grid-template-columns:1fr auto;gap:4px}.stores a span+span{grid-row:2;margin:0;text-align:left}.stores a svg{grid-row:1/3;grid-column:2}}
