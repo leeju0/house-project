@@ -11,9 +11,9 @@ QR로 접속하는 주안동 주민용 정적 웹페이지입니다. 한국어, 
 
 ## 관리
 
-`public/index.html`을 브라우저에서 바로 열 수 있습니다. 24개 품목 그림은 `public/guide.svg`에, 품목별 예시와 안내는 `public/catalogue.js`에, 기본 문구와 구매 링크는 `public/app.js`에 있습니다. 쿠팡은 용량별 검색 링크입니다. 매장 재고는 실시간으로 확인하지 않습니다.
+`public/index.html`을 브라우저에서 바로 열 수 있습니다. 24개 품목 그림은 `public/guide.svg`에, 품목별 예시와 안내는 `public/catalogue.js`에, 기본 문구와 구매 링크는 `public/app.js`에 있습니다. 30L와 50L는 권장 용량이며 쿠팡 버튼은 코멧 상품 페이지로 연결됩니다. 매장 재고는 실시간으로 확인하지 않습니다.
 
-종이 수거 박스와 음식물 전용봉투 사용 여부는 현장 기준입니다. 게시 전 실제 수거 방식과 CU 판매 여부를 확인하세요.
+종이류를 담는 상자와 음식물 전용봉투 사용 여부는 현장 기준입니다. 게시 전 실제 수거 방식과 CU 판매 여부를 확인하세요.
 
 - [미추홀구 재활용품 배출](https://www.michuhol.go.kr/main/content.do?sq=446)
 - [미추홀구 음식물 배출](https://www.michuhol.go.kr/main/content.do?sq=445)

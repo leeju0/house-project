@@ -1,38 +1,39 @@
 const texts = {
 ko: {
- ui:["우리집 분리배출","무엇을 버리시나요?","봉투가 필요하신가요?","종량제봉투 · 음식물봉투","CU 주안수석점 · 주안동 804-32 1층","네이버 지도에서 보기","재활용 투명봉투","쿠팡에서 원하는 크기의 투명봉투를 검색하세요.","검색","CU 직원에게 이 문구를 보여주세요.","미추홀구 공식 안내","재활용품","음식물","닫기"],
+ ui:["우리집 분리배출","무엇을 버리시나요?","봉투가 필요하신가요?","종량제봉투 · 음식물봉투","CU 주안수석점 · 주안동 804-32 1층","네이버 지도에서 보기","코멧 분리수거 봉투","권장 용량 30L · 50L","쿠팡에서 보기","CU 직원에게 이 문구를 보여주세요.","미추홀구 공식 안내","재활용품","음식물","닫기"],
  items:[
-  ["종이류","종이백, 상자, 신문","종이 수거 박스","종이백은 비우고 종이만 박스에 넣어 주세요."],
+  ["종이류","종이백, 상자, 신문","아무 상자에"],
   ["재활용품","페트병, 배달 용기, 캔","투명봉투","종이백 대신 투명봉투에 종류별로 나눠 담아 주세요."],
   ["일반쓰레기","휴지, 뼈, 달걀 껍데기","종량제봉투","뼈와 달걀 껍데기도 일반쓰레기예요."],
   ["음식물쓰레기","남은 밥, 과일 껍질, 채소","음식물 전용봉투","음식물만 전용봉투에 담아 음식물 수거통에 넣어 주세요."]
  ]},
 zh: {
- ui:["本楼垃圾分类","您要扔什么？","需要垃圾袋吗？","普通垃圾袋和厨余垃圾袋","CU 주안수석점 · 주안동 804-32 1楼","在 Naver 地图查看","透明回收袋","按容量在 Coupang 搜索透明回收袋。","搜索","请向 CU 店员出示下面的韩语。","弥邹忽区官方指南","可回收物","厨余垃圾","关闭"],
+ ui:["本楼垃圾分类","您要扔什么？","需要垃圾袋吗？","普通垃圾袋和厨余垃圾袋","CU 주안수석점 · 주안동 804-32 1楼","在 Naver 地图查看","Comet 分类垃圾袋","建议容量 30L · 50L","在 Coupang 查看","请向 CU 店员出示下面的韩语。","弥邹忽区官方指南","可回收物","厨余垃圾","关闭"],
  items:[
-  ["纸类","纸袋、纸箱、报纸","废纸回收箱","请清空纸袋，只把纸类放入回收箱。"],
+  ["纸类","纸袋、纸箱、报纸","任意纸箱"],
   ["可回收物","塑料瓶、外卖盒、罐头","透明袋","请按种类分装到透明袋里，不要用纸袋。"],
   ["普通垃圾","纸巾、骨头、蛋壳","指定计量垃圾袋","骨头和蛋壳也属于普通垃圾。"],
   ["厨余垃圾","剩饭、果皮、蔬菜","厨余专用袋","请只将厨余装入专用袋，放入厨余桶。"]
  ]},
 ja: {
- ui:["ごみの分け方","何を捨てますか？","ごみ袋が必要ですか？","一般ごみ・生ごみ指定袋","CU 주안수석점 · 주안동 804-32 1階","Naver マップで見る","資源ごみ用の透明袋","容量を選んで Coupang で透明袋を検索できます。","検索","CU の店員にこの韓国語を見せてください。","ミチュホル区公式案内","資源ごみ","生ごみ","閉じる"],
+ ui:["ごみの分け方","何を捨てますか？","ごみ袋が必要ですか？","一般ごみ・生ごみ指定袋","CU 주안수석점 · 주안동 804-32 1階","Naver マップで見る","Comet 分別用ごみ袋","おすすめの容量 30L・50L","Coupang で見る","CU の店員にこの韓国語を見せてください。","ミチュホル区公式案内","資源ごみ","生ごみ","閉じる"],
  items:[
-  ["紙類","紙袋・段ボール・新聞","古紙回収箱","紙袋を空にして、紙だけを回収箱へ。"],
+  ["紙類","紙袋・段ボール・新聞","どの段ボール箱でもOK"],
   ["資源ごみ","ペットボトル・出前容器・缶","透明袋","紙袋は使わず、種類ごとに透明袋へ。"],
   ["一般ごみ","ティッシュ・骨・卵の殻","一般ごみ指定袋","骨や卵の殻も一般ごみです。"],
   ["生ごみ","残りご飯・果物の皮・野菜","生ごみ指定袋","生ごみだけを指定袋に入れ、生ごみ回収容器へ。"]
  ]},
 en: {
- ui:["Waste sorting","What are you throwing away?","Need bags?","Official general & food waste bags","CU 주안수석점 · 804-32 Juan-dong, 1F","Open in Naver Map","Clear recycling bags","Choose a size to search Coupang for clear bags.","Search","Show this Korean phrase to the CU cashier.","Michuhol-gu guidelines","Recycling","Food waste","Close"],
+ ui:["Waste sorting","What are you throwing away?","Need bags?","Official general & food waste bags","CU 주안수석점 · 804-32 Juan-dong, 1F","Open in Naver Map","Comet recycling bags","Suggested sizes 30L · 50L","View on Coupang","Show this Korean phrase to the CU cashier.","Michuhol-gu guidelines","Recycling","Food waste","Close"],
  items:[
-  ["Paper","Paper bags, boxes, newspapers","Paper collection box","Empty paper bags. Put only paper in the box."],
+  ["Paper","Paper bags, boxes, newspapers","Any cardboard box"],
   ["Recycling","PET bottles, takeout tubs, cans","Clear bags","Use a separate clear bag for each material. No paper bags."],
   ["General waste","Tissues, bones, eggshells","Official trash bag","Bones and eggshells go here too."],
   ["Food waste","Rice, fruit peels, vegetables","Official food waste bag","Put food scraps alone in the official bag, then in the food bin."]
  ]}
 }
 
+const cometUrl="https://www.coupang.com/vp/products/8350616562?itemId=25225000919&vendorItemId=92221275412"
 const main=document.querySelector('main'), dialog=document.querySelector('dialog'), lang=document.querySelector('#lang')
 const icon=d=>`<svg viewBox="0 0 24 24" aria-hidden="true"><path d="${d}"/></svg>`
 const external=icon('M6 18 18 6M6 6h12v12')
@@ -54,7 +55,7 @@ function render(code){
  <p>${t[4]}</p>${link('https://map.naver.com/p/search/'+encodeURIComponent('CU 주안수석점'),t[5])}
  <p>${t[9]}</p>${phrases.map((s,j)=>i==null||i===j+2?`<blockquote lang="ko">“${s}”</blockquote>`:'').join('')}</section>`
  const bags=`<section class="shop"><strong><i class="cp">cou<span>pang</span></i><b>${t[6]}</b></strong>
- <p>${t[7]}</p><div class="links">${[30,50].map(n=>link('https://www.coupang.com/np/search?q='+encodeURIComponent('재활용 투명 비닐봉투 '+n+'L'),code==='en'?'Search '+n+'L':n+'L '+t[8])).join('')}</div></section>`
+ <p>${t[7]}</p>${link(cometUrl,t[8])}</section>`
  main.innerHTML=`<h1>${t[1]}</h1>
  <div class="grid">${items.map(([name,examples,target],i)=>`<button class="card" style="--bg:${colors[i][0]};--ink:${colors[i][1]}">${picture(i)}${icon('M9 5l7 7-7 7')}<b>${name}</b><p>${examples}</p><span>${icon('M3 12h18m-7-7 7 7-7 7')}${target}</span></button>`).join('')}</div>
  <h2>${t[2]}</h2><div class="buy">${shop()}${bags}</div>
@@ -62,7 +63,7 @@ function render(code){
  const cards=[...main.querySelectorAll('.card')]
  cards.forEach((card,i)=>card.onclick=()=>{
  const [name,,target,detail]=items[i]
- dialog.innerHTML=`<div class="dialog-head"><button aria-label="${t[13]}">${icon('M5 5l14 14M5 19 19 5')}</button><h2 id="title">${name} → ${target}</h2></div><p>${detail}</p>${list(i)}${i===0?'':i===1?bags:shop(i)}`
+ dialog.innerHTML=`<div class="dialog-head"><button aria-label="${t[13]}">${icon('M5 5l14 14M5 19 19 5')}</button><h2 id="title">${name} → ${target}</h2></div>${detail?`<p>${detail}</p>`:''}${list(i)}${i===0?'':i===1?bags:shop(i)}`
  dialog.querySelector('button').onclick=()=>dialog.close()
  dialog.showModal()
  dialog.scrollTop=0
