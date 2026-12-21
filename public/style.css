@@ -95,3 +95,17 @@ header strong:lang(en){font-size:15px}
 }
 @media(max-width:380px){.card{padding:12px 9px}header label svg{display:none}select{padding:0;margin:0}header label{padding:0 4px}}
 
+.quick{display:flex;gap:7px;flex-wrap:wrap;margin-top:14px}
+.quick button{background:white;border:1px solid #dae4dd;border-radius:24px;padding:7px 12px;font-size:14px;color:#315348}
+.quick button[aria-pressed=true],.quick button:hover{background:#087958;color:white}
+.examples{margin:0 0 20px;padding:0;list-style:none;line-height:1.55;font-size:15px}
+.examples li{border-top:1px solid #20393022;padding:10px 0}
+.examples li div{font-size:14px;color:#425553;margin-top:4px}
+.filtered{grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));align-items:start}
+.filtered .card:not([hidden]){padding:18px;width:100%;display:block}
+.filtered .pic{float:left;width:55px;height:55px;margin-right:12px}
+.filtered .card span{margin-top:6px}
+.filtered .card p{display:none}
+.matches .examples{clear:both;margin:12px 0 0}
+.matches li:last-child{padding-bottom:0}
+@media(max-width:540px){.quick button{font-size:13px;padding:7px 10px}.quick{gap:5px}}
