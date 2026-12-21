@@ -1,6 +1,6 @@
 const texts = {
 ko: {
- ui:["분리수거 도우미","무엇을 버리시나요?","봉투는 어디에서 살 수 있나요?","종량제봉투 · 음식물봉투","가까운 편의점이나 마트에서 종량제봉투와 음식물 전용봉투를 살 수 있어요.","주변 판매점 5곳 · 네이버 지도","코멧 분리수거 봉투","권장 용량 30L · 50L","쿠팡에서 보기","직원에게 이 문구를 보여 주세요.","미추홀구청 공식 배출 안내","재활용품","음식물","닫기","매장별로 봉투 종류와 재고가 다를 수 있어요."],
+ ui:["분리수거 도우미","무엇을 버리시나요?","봉투는 어디에서 살 수 있나요?","종량제봉투 · 음식물봉투","가까운 편의점이나 마트에서 종량제봉투와 음식물 전용봉투를 살 수 있어요.","주변 매장 지도 보기","코멧 분리수거 봉투","권장 용량 30L · 50L","쿠팡에서 보기","직원에게 이 문구를 보여 주세요.","미추홀구청 공식 배출 안내","재활용품","음식물","닫기","매장별로 봉투 종류와 재고가 다를 수 있어요."],
  items:[
   ["종이류","종이백, 상자, 신문","아무 상자에"],
 ["재활용품","페트병, 배달 용기, 캔","투명봉투","종이백 대신 투명봉투에 종류별로 나눠 담아 주세요."],
@@ -8,7 +8,7 @@ ko: {
 ["음식물쓰레기","남은 밥, 과일 껍질, 채소","음식물 전용봉투","음식물만 전용봉투에 담아 음식물 수거통에 넣어 주세요."]
  ]},
 zh: {
- ui:["垃圾分类助手","您要扔什么？","在哪里可以买到垃圾袋？","普通垃圾袋和厨余垃圾袋","普通垃圾袋和厨余专用袋可在附近的便利店或超市购买。","附近 5 家店 · Naver 地图","Comet 分类垃圾袋","建议容量 30L · 50L","在 Coupang 查看","请向店员出示下面的韩语。","弥邹忽区政府官方垃圾分类指南","可回收物","厨余垃圾","关闭","各店的垃圾袋种类和库存可能不同。"],
+ ui:["垃圾分类助手","您要扔什么？","在哪里可以买到垃圾袋？","普通垃圾袋和厨余垃圾袋","普通垃圾袋和厨余专用袋可在附近的便利店或超市购买。","查看附近商店地图","Comet 分类垃圾袋","建议容量 30L · 50L","在 Coupang 查看","请向店员出示下面的韩语。","弥邹忽区政府官方垃圾分类指南","可回收物","厨余垃圾","关闭","各店的垃圾袋种类和库存可能不同。"],
  items:[
   ["纸类","纸袋、纸箱、报纸","任意纸箱"],
 ["可回收物","塑料瓶、外卖盒、罐头","透明袋","请按种类分装到透明袋里，不要用纸袋。"],
@@ -16,7 +16,7 @@ zh: {
 ["厨余垃圾","剩饭、果皮、蔬菜","厨余专用袋","请只将厨余装入专用袋，放入厨余桶。"]
  ]},
 ja: {
- ui:["ごみ分別ガイド","何を捨てますか？","ごみ袋はどこで買えますか？","一般ごみ・生ごみ指定袋","一般ごみと生ごみの指定袋は近くのコンビニやスーパーで買えます。","近くの販売店 5 件 · Naver マップ","Comet 分別用ごみ袋","おすすめの容量 30L・50L","Coupang で見る","店員にこの韓国語を見せてください。","ミチュホル区役所の公式ごみ出し案内","資源ごみ","生ごみ","閉じる","種類や在庫は店舗によって異なります。"],
+ ui:["ごみ分別ガイド","何を捨てますか？","ごみ袋はどこで買えますか？","一般ごみ・生ごみ指定袋","一般ごみと生ごみの指定袋は近くのコンビニやスーパーで買えます。","近くのお店を地図で見る","Comet 分別用ごみ袋","おすすめの容量 30L・50L","Coupang で見る","店員にこの韓国語を見せてください。","ミチュホル区役所の公式ごみ出し案内","資源ごみ","生ごみ","閉じる","種類や在庫は店舗によって異なります。"],
  items:[
   ["紙類","紙袋・段ボール・新聞","どの段ボール箱でもOK"],
 ["資源ごみ","ペットボトル・出前容器・缶","透明袋","紙袋は使わず、種類ごとに透明袋へ。"],
@@ -24,7 +24,7 @@ ja: {
 ["生ごみ","残りご飯・果物の皮・野菜","生ごみ指定袋","生ごみだけを指定袋に入れ、生ごみ回収容器へ。"]
  ]},
 en: {
- ui:["Waste sorting guide","What are you throwing away?","Where can I buy bags?","Official general & food waste bags","You can buy official general and food waste bags at nearby convenience stores and supermarkets.","5 nearby stores · Naver Map","Comet recycling bags","Suggested sizes 30L · 50L","View on Coupang","Show the cashier the Korean phrase below.","Official Michuhol-gu waste guide","Recycling","Food waste","Close","Bag types and stock vary by store."],
+ ui:["Waste sorting guide","What are you throwing away?","Where can I buy bags?","Official general & food waste bags","You can buy official general and food waste bags at nearby convenience stores and supermarkets.","View nearby stores on the map","Comet recycling bags","Suggested sizes 30L · 50L","View on Coupang","Show the cashier the Korean phrase below.","Official Michuhol-gu waste guide","Recycling","Food waste","Close","Bag types and stock vary by store."],
  items:[
   ["Paper","Paper bags, boxes, newspapers","Any cardboard box"],
 ["Recycling","PET bottles, takeout tubs, cans","Clear bags","Use a separate clear bag for each material. No paper bags."],
@@ -46,14 +46,12 @@ const featured=[[0,1,2],[5,6,8],[11,15,16],[19,21,22]]
 const picture=i=>`<div class="objects">${featured[i].map(artwork).join('')}</div>`
 const colors=[['#fff0d5','#894800'],['#e1efff','#195ba5'],['#eeebfb','#584694'],['#ffe7df','#ac3925']]
 const stores=[
- ['CU 주안수석점','인주대로292번길 14'],
- ['GS25 주안용일점','한나루로 490'],
- ['이마트24 주안한나루점','한나루로526번길 10'],
- ['제이마트','한나루로516번길 39'],
- ['사거리마트','한나루로 536']
+ ['CU 주안수석점','주안동 804-32','https://map.naver.com/p/search/'+encodeURIComponent('인천 미추홀구 인주대로292번길 14')],
+ ['이마트24 주안인주대로점','주안동 804-32','https://www.google.com/maps?fvr=1&pvq=Cg0vZy8xMWY2NGRnM3dn&vet=10CAAQoqAOahcKEwjohYuwouSYAxUAAAAAHQAAAAAQJA..i&cs=1&um=1&ie=UTF-8&fb=1&gl=kr&sa=X&ftid=0x357b79095667dd89:0x589e47f85ac4c096'],
+ ['월드마트','주안동 723-15','https://www.google.com/maps?sca_esv=39c5f8d8aa34efc4&fvr=1&pvq=Cg0vZy8xMWcwa2pnX200&vet=10CAAQoqAOahcKEwjIvpe-ouSYAxUAAAAAHQAAAAAQLg..i&cs=1&um=1&ie=UTF-8&fb=1&gl=kr&sa=X&ftid=0x357b790c743cdd7b:0x34fe9ea29aa520c']
 ]
-const storeLinks=stores.map(([name,address])=>link(
- 'https://map.naver.com/p/search/'+encodeURIComponent('인천 미추홀구 '+address),
+const storeLinks=stores.map(([name,address,url])=>link(
+ url,
  `<span lang="ko">${name}</span><span lang="ko">${address}</span>`
 )).join('')
 const phrases=['일반쓰레기 종량제봉투 주세요.','음식물쓰레기 전용봉투 주세요.']
