@@ -40,7 +40,7 @@ const external=icon('M6 18 18 6M6 6h12v12')
 const link=(url,name)=>`<a target="_blank" rel="noopener noreferrer" href="${url}">${name} ${external}</a>`
 const artwork=id=>`<div class="art" aria-hidden="true" style="background-position:${id%6*20}% ${Math.floor(id/6)*100/3}%"></div>`
 const groups=[[0,1,2,3,4],[5,6,7,8,9,10],[11,12,13,14,15,16,17,18],[19,20,21,22,23]]
-const containers=['box.svg','clear.svg','general.jpg','food.jpg']
+const containers=['box.svg','clear.svg','general.png','food.png']
 const containerImage=(i,target)=>`<div class="container-image ${i>=2?'photo':''}"><img src="${containers[i]}" alt="${i>=2?target:''}" decoding="async"></div>`
 const featured=[[0,1,2],[5,6,8],[11,15,16],[19,21,22]]
 const picture=i=>`<div class="objects">${featured[i].map(artwork).join('')}</div>`

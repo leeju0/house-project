@@ -123,16 +123,14 @@ dialog button{position:sticky;float:right;top:0;right:0;z-index:2;width:38px;hei
 .destination span{margin:0;line-height:1.35}
 .container-image{display:grid;place-items:center;flex:none;width:clamp(56px,6vw,78px);aspect-ratio:1;border-radius:13px;overflow:hidden;background:#ffffffbf;box-shadow:0 0 0 1px #1b302a0a}
 .container-image img{display:block;width:92%}
-.photo img{width:100%;height:100%;object-fit:cover;transform:rotate(90deg)}
+.photo{background:#fff;position:relative}
+.photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
 dialog .container-image{width:115px;margin:0 auto 16px}
-dialog .photo{width:min(100%,285px,31vh);aspect-ratio:3/4;position:relative}
-dialog .photo img{position:absolute;width:133.333%;height:75%;left:-16.666%;top:12.5%}
+dialog .photo{width:min(100%,285px,31vh);aspect-ratio:3/4}
 @media(max-width:990px){.card{padding-bottom:14px}.destination span{font-size:15px;gap:2px}.destination svg{width:14px}}
 @media(max-width:760px){.destination .container-image{width:clamp(52px,14vw,74px)}.destination span{font-size:14px}.destination{padding-top:10px}}
 @media(max-width:420px){.destination span{font-size:13px}.destination span svg{width:12px}.destination .container-image{width:46px}}
 @media(max-width:360px){.destination .container-image{width:41px}.destination span{font-size:12px}}
-.photo img{filter:url(#even-light) grayscale(1) contrast(1.1)}
-.photo img[src="food.jpg"]{filter:url(#even-light) saturate(1.08) contrast(1.04)}
 .stores{margin-bottom:15px}
 .stores summary{cursor:pointer;background:#e5f6ec;color:#006c4b;font-weight:700;padding:13px;border-radius:12px;text-align:center;font-size:15px}
 .stores a{justify-content:space-between;background:transparent;padding:13px 3px;border-radius:0;border-bottom:1px solid #e3ebe6;font-size:14px;gap:6px}

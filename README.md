@@ -14,7 +14,7 @@
 
 웹페이지를 배포한 뒤 **배포 주소를 QR 코드로 만들어 출력하고 분리수거장에 붙이면 됩니다.** 같은 주소를 유지하면 안내가 바뀌어도 QR 코드를 다시 인쇄할 필요가 없습니다.
 
-현재 예시는 인천 미추홀구 주안동 기준입니다. [배출 방법과 주변 판매점](public/app.js), [품목 예시](public/catalogue.js), [일반용 봉투](public/general.jpg)와 [음식물용 봉투](public/food.jpg) 사진을 지역에 맞게 바꿔 사용할 수 있습니다.
+현재 예시는 인천 미추홀구 주안동 기준입니다. [배출 방법과 주변 판매점](public/app.js), [품목 예시](public/catalogue.js), [일반용 봉투](public/general.png)와 [음식물용 봉투](public/food.png) 사진을 지역에 맞게 바꿔 사용할 수 있습니다.
 
 별도 빌드 없이 `public` 폴더를 정적 사이트로 배포합니다. Cloudflare Pages에서는 `main` 브랜치를 연결하고 빌드 명령을 비운 채 출력 폴더를 `public`으로 설정하면 됩니다.
 
